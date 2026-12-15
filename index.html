@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07152f"><meta name="description" content="Un pequeño universo hecho con amor para Marcita.">
+<link rel="icon" href="pngwing.com.png" type="image/png"><link rel="apple-touch-icon" href="logo.jpg">
 <title>Para Marcita 🦦</title>
 <style>
 :root{--navy:#061126;--blue:#102b57;--ice:#dceaff;--muted:#a9bfdf;--glow:#8dbdff;--violet:#b9a7ff}
@@ -19,20 +20,20 @@ section{padding:75px 0;scroll-margin-top:25px}.section-title{text-align:center;f
 <section id="carta"><h2 class="section-title">Unas palabras para vos</h2><p class="section-sub">DE MI CORAZÓN AL TUYO</p><article class="panel letter">
 <p>Mi Marcita,</p>
 <p>Quería regalarte un rinconcito en internet, pero en realidad lo que quería era encontrar otra manera de hacerte sentir cerquita, incluso cuando la distancia no nos deja estar donde quisiéramos.</p>
-<p>Este pequeño universo es para vos: para que puedas volver cuando quieras, mirar nuestras fotos, escuchar esas canciones y recordar que hay alguien que piensa en vos con muchísimo cariño.</p>
+<p>Este pequeño universo es para vos: para que puedas volver cuando quieras, mirar nuestras fotos, escuchar esas canciones y recordar que hay alguien que piensa en vos con muchísimo amor.</p>
 <p>No hace falta que sea una fecha especial para recordarte lo importante que sos para mí. Ojalá esta página te saque una sonrisa y te abrace un poquito en esos momentos en los que no puedo hacerlo en persona.</p>
 <p>Gracias por ser vos, por cada recuerdo y por todos los que todavía nos quedan por crear.</p>
-<p class="signature">Con todo mi cariño,<br>el que te piensa incluso mirando las estrellas. ❤️</p>
+<p class="signature">Con todo mi amor,<br>el que te piensa incluso mirando las estrellas. ❤️</p>
 </article></section>
 <section id="tiempo"><h2 class="section-title">Nuestro tiempo</h2><p class="section-sub">CADA SEGUNDO ES PARTE DE NUESTRA HISTORIA</p><div class="counter"><div class="timebox"><strong id="days">—</strong><span>Días</span></div><div class="timebox"><strong id="hours">—</strong><span>Horas</span></div><div class="timebox"><strong id="minutes">—</strong><span>Minutos</span></div><div class="timebox"><strong id="seconds">—</strong><span>Segundos</span></div></div><p class="note" id="counter-note">Un contador de todos los momentos compartidos.</p></section>
-<section id="fotos"><h2 class="section-title">Pequeños instantes</h2><p class="section-sub">RECUERDOS QUE QUIERO GUARDAR CON VOS</p><div class="gallery"><div class="photo"><span>📷 Foto favorita 1<br><br>Reemplazá por tu foto</span></div><div class="photo"><span>📷 Foto favorita 2<br><br>Reemplazá por tu foto</span></div><div class="photo"><span>📷 Foto favorita 3<br><br>Reemplazá por tu foto</span></div></div></section>
-<section id="canciones"><h2 class="section-title">Nuestra banda sonora</h2><p class="section-sub">ALGUNAS CANCIONES QUE QUIERO COMPARTIR CON VOS</p><div class="songs"><div class="song"><div class="disc"></div><div><b>Una canción para vos</b><small>Agregá el título y artista</small></div><a href="https://open.spotify.com/" target="_blank" rel="noopener">ESCUCHAR ↗</a></div><div class="song"><div class="disc"></div><div><b>Otra que me hace pensar en vos</b><small>Agregá el título y artista</small></div><a href="https://open.spotify.com/" target="_blank" rel="noopener">ESCUCHAR ↗</a></div></div></section>
+<section id="fotos"><h2 class="section-title">Pequeños instantes</h2><p class="section-sub">FOTOS QUE ME ENCANTAN</p><div class="gallery"><div class="photo"><img src="3.jpg" alt="" class="3"></div><div class="photo"><img src="1.jpg" alt=""></div><div class="photo"><img src="2.jpg" alt="" class=""></div></div></section>
+<section id="canciones"><h2 class="section-title">Nuestra canción</h2><p class="section-sub">ALGUNAS CANCIONES QUE QUIERO COMPARTIR CON VOS</p><div class="songs"><div class="song"><div class="disc"></div><div><b>Una canción para vos</b><small>Strawberry Guy - Mrs Magic</small></div><a href="https://open.spotify.com/intl-es/track/0TZejo18HlJ86OrWNsXKnw?si=33b6bba84b2f45af" target="_blank" rel="noopener">ESCUCHAR ↗</a></div><div class="song"><div class="disc"></div><div><b>Otra que me hace pensar en vos</b><small>The Weeknd - Die For You - ft. Ariana Grande</small></div><a href="https://open.spotify.com/intl-es/track/4JNdwEfqwFRiAeEISC8RU8?si=897c521e171345e5" target="_blank" rel="noopener">ESCUCHAR ↗</a></div></div></section>
 <section class="final"><div class="heart">✦ ☾ ✦</div><h2 class="section-title">Aunque nos separen kilómetros...</h2><p>...siempre hay un pedacito de mi día, de mis pensamientos y de mi corazón que encuentra el camino hasta vos.</p><div class="heart">♡</div></section>
-<footer class="footer">HECHO CON CARIÑO, PARA MARCITA 🦦</footer>
+<footer class="footer">HECHO CON CARIÑO, PARA MARIANGEL 🦦</footer>
 </main>
 <script>
 // PERSONALIZÁ ESTA FECHA con el día en que comenzaron su relación: AAAA-MM-DD
-const relationshipStart = "AAAA-MM-DD";
+const relationshipStart = "2026-07-13";
 function updateCounter(){const start=new Date(relationshipStart+"T00:00:00");const note=document.getElementById('counter-note');if(Number.isNaN(start.getTime())||relationshipStart.includes('AAAA')){note.textContent='Configurá la fecha en el código para empezar a contar su historia. ❤️';return;}let diff=Date.now()-start.getTime();if(diff<0){note.textContent='La fecha elegida todavía no llegó.';return;}const d=Math.floor(diff/86400000);const h=Math.floor(diff%86400000/3600000);const m=Math.floor(diff%3600000/60000);const s=Math.floor(diff%60000/1000);document.getElementById('days').textContent=d;document.getElementById('hours').textContent=h;document.getElementById('minutes').textContent=m;document.getElementById('seconds').textContent=s;note.textContent='Y todavía nos quedan muchísimos momentos por vivir.';}
 updateCounter();setInterval(updateCounter,1000);
 </script>
